@@ -1,4 +1,4 @@
-### [Главная страница](https://github.com/tp2020/labrabota10gruppa2-group2/wikii)
+### [Главная страница](https://github.com/tp2020/labrabota10gruppa2-group2/wiki)
 ### [Функциональные требования](https://github.com/tp2020/labrabota10gruppa2-group2/wiki/Функциональные-требования)
 ### [Диаграмма классов](https://github.com/tp2020/labrabota10gruppa2-group2/wiki/Диаграмма-классов)
 ### [Дополнительная спецификация](https://github.com/tp2020/labrabota10gruppa2-group2/wiki/Дополнительная-спецификация)
