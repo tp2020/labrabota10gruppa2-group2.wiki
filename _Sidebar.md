@@ -4,4 +4,4 @@
 ### [Дополнительная спецификация](https://github.com/tp2020/labrabota10gruppa2-group2/wiki/Дополнительная-спецификация)
 ### [Схема базы данных](https://github.com/tp2020/labrabota10gruppa2-group2/wiki/Схема-базы-данных)
 ### [UI приложения](https://github.com/tp2020/labrabota10gruppa2-group2/wiki/Знакомство-с-UI-приложения)
-### [Презентация проекта](https://github.com/tp2020/labrabota5gruppa2-group2/wiki/Презентация-проекта)
+### [Презентация проекта](https://github.com/tp2020/labrabota10gruppa2-group2/wiki/Презентация-проекта)
