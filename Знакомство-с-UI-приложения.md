@@ -1,1 +1,5 @@
-mockups
+![Экран входа](https://github.com/tp2020/labrabota10gruppa2-group2/blob/master/BankApp_Mockups/LoginScreen.png)
+![Экран счетов пользователя](https://github.com/tp2020/labrabota10gruppa2-group2/blob/master/BankApp_Mockups/AccountsScreen.png)
+![Экран подробностей счёта](https://github.com/tp2020/labrabota10gruppa2-group2/blob/master/BankApp_Mockups/AccountDetailsScreen.png)
+![Экран конвертера валют](https://github.com/tp2020/labrabota10gruppa2-group2/blob/master/BankApp_Mockups/CurrencySrceen.png)
+![Экран карты отделений](https://github.com/tp2020/labrabota10gruppa2-group2/blob/master/BankApp_Mockups/MapScreen.png)
